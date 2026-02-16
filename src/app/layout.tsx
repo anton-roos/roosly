@@ -6,7 +6,7 @@ import Providers from "@/components/Providers";
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#FF033E',
+  themeColor: '#000000',
 };
 
 export const metadata: Metadata = {
