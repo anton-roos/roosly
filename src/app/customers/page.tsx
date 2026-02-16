@@ -168,6 +168,12 @@ export default function CustomersPage() {
                                 >
                                     Customers
                                 </Link>
+                                <Link 
+                                    href="/invoices"
+                                    className="text-gray-400 hover:text-white transition-colors"
+                                >
+                                    Invoices
+                                </Link>
                             </nav>
                         </div>
                         <div className="flex items-center space-x-4">

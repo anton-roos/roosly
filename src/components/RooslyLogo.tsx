@@ -8,7 +8,7 @@ interface RooslyLogoProps {
 const RooslyLogo = ({ className = "", size = 200 }: RooslyLogoProps) => {
   return (
     <Image 
-      src="/logo.svg" 
+      src="/roosly.png" 
       alt="Roosly Logo" 
       className={className} 
       width={size} 

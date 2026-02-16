@@ -1,29 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
     /* Color Palette */
-    --primary-color: #FF033E;
-    --primary-hover: #b62454;
-    --secondary-color: #b62454;
-    --accent-color: #008000;
-    --accent-hover: #d97706;
+    --primary-color: #000000;
+    --primary-hover: #000000;
+    --secondary-color: #000000;
+    --accent-color: #000000;
+    --accent-hover: #000000;
     
     /* Text Colors */
-    --text-dark: #1f2937;
-    --text-light: #6b7280;
+    --text-dark: #000000;
+    --text-light: #000000;
     --text-white: #ffffff;
     
     /* Background Colors */
-    --bg-light: #f9fafb;
+    --bg-light: #ffffff;
     --bg-white: #ffffff;
-    --bg-gradient-start: var(--primary-color);
-    --bg-gradient-end: var(--secondary-color);
+    --bg-gradient-start: #000000;
+    --bg-gradient-end: #000000;
     
     /* Borders & Shadows */
-    --border-color: #e5e7eb;
+    --border-color: #000000;
     --border-radius: 8px;
     --border-radius-sm: 4px;
-    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
-    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
-    --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.15);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.4);
     
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -144,7 +148,7 @@ body {
 }
 
 .hero {
-    background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+    background: #000000;
     color: var(--text-white);
     padding: 100px 20px;
     text-align: center;
@@ -290,7 +294,7 @@ body {
 }
 
 .service-card.expanded {
-    background: linear-gradient(135deg, var(--bg-white) 0%, var(--bg-light) 100%);
+    background: var(--bg-white);
     border: 2px solid var(--primary-color);
     transform: scale(1.02);
 }
@@ -388,7 +392,7 @@ body {
 .contact-form textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(255, 3, 62, 0.1);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.1);
 }
 
 .submit-btn {
@@ -429,21 +433,21 @@ body {
 }
 
 #form-message.success {
-    background: #d1fae5;
-    color: #065f46;
+    background: #ffffff;
+    color: #000000;
     display: block;
-    border: 1px solid #10b981;
+    border: 2px solid #000000;
 }
 
 #form-message.error {
-    background: #fee2e2;
-    color: #991b1b;
+    background: #000000;
+    color: #ffffff;
     display: block;
-    border: 1px solid #ef4444;
+    border: 2px solid #000000;
 }
 
 .footer {
-    background: var(--text-dark);
+    background: #000000;
     color: var(--text-white);
     padding: var(--spacing-md) 20px;
     text-align: center;
@@ -470,7 +474,7 @@ body {
 }
 
 .social-links a:hover {
-    color: var(--accent-color);
+    color: #ffffff;
     transform: translateY(-2px);
 }
 
