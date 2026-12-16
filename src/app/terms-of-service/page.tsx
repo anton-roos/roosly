@@ -1,14 +1,11 @@
-import React from "react";
-import Markdown from "react-markdown";
-import fs from "fs";
-import path from "path";
+import type { Metadata } from "next";
+import LegalPage from "@/components/site/LegalPage";
 
-export default async function TermsOfServicePage() {
-  const filePath = path.join(process.cwd(), "src/app/terms-of-service/page.md");
-  const fileContents = fs.readFileSync(filePath, "utf8");
-  return (
-    <main className="prose mx-auto p-8">
-      <Markdown>{fileContents}</Markdown>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Terms of service",
+  description: "The terms that apply when you use Roosly's website and services.",
+};
+
+export default function Page() {
+  return <LegalPage slug="terms-of-service" />;
 }

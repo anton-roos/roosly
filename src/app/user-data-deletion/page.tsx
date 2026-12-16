@@ -1,14 +1,11 @@
-import React from "react";
-import Markdown from "react-markdown";
-import fs from "fs";
-import path from "path";
+import type { Metadata } from "next";
+import LegalPage from "@/components/site/LegalPage";
 
-export default async function UserDataDeletionPage() {
-  const filePath = path.join(process.cwd(), "src/app/user-data-deletion/page.md");
-  const fileContents = fs.readFileSync(filePath, "utf8");
-  return (
-    <main className="prose mx-auto p-8">
-      <Markdown>{fileContents}</Markdown>
-    </main>
-  );
+export const metadata: Metadata = {
+  title: "Data deletion",
+  description: "How to ask Roosly to delete your personal data.",
+};
+
+export default function Page() {
+  return <LegalPage slug="user-data-deletion" />;
 }

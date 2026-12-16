@@ -6,30 +6,30 @@ import Providers from "@/components/Providers";
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#000000',
+  themeColor: '#ff033e',
 };
 
 export const metadata: Metadata = {
   title: {
-    default: "Roosly - AI-Driven Digital Transformation",
+    default: "Roosly: websites, apps and software",
     template: "%s | Roosly",
   },
-  description: "Transform your business with AI-powered solutions. Expert consulting in AI strategy, intelligent software engineering, and digital transformation.",
-  keywords: ['AI consulting', 'digital transformation', 'AI strategy', 'software engineering', 'web development', 'mobile apps', 'business advisory'],
+  description: "Roosly designs, builds and looks after websites, apps and custom software, and advises on technology and AI.",
+  keywords: ['web development', 'website hosting', 'custom software', 'mobile apps', 'AI consulting', 'technical consulting'],
   authors: [{ name: 'Roosly' }],
   creator: 'Roosly',
   openGraph: {
     type: 'website',
     locale: 'en_US',
     url: 'https://roosly.com',
-    title: 'Roosly - AI-Driven Digital Transformation',
-    description: 'Transform your business with AI-powered solutions',
+    title: 'Roosly: websites, apps and software',
+    description: 'Websites, apps and software built around your business',
     siteName: 'Roosly',
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Roosly - AI-Driven Digital Transformation',
-    description: 'Transform your business with AI-powered solutions',
+    card: 'summary',
+    title: 'Roosly: websites, apps and software',
+    description: 'Websites, apps and software built around your business',
     creator: '@antonieroos',
   },
   robots: {
@@ -46,9 +46,12 @@ export default function RootLayout({
   const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
   return (
-    <html lang="en">
-      <head>
-        {gaId && (
+    <html lang="en" data-scroll-behavior="smooth">
+      <body>
+        <Providers>
+          {children}
+        </Providers>
+        {gaId ? (
           <>
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
@@ -65,12 +68,7 @@ export default function RootLayout({
               `}
             </Script>
           </>
-        )}
-      </head>
-      <body>
-        <Providers>
-          {children}
-        </Providers>
+        ) : null}
       </body>
     </html>
   );

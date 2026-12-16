@@ -111,10 +111,6 @@ export default function LoginPage() {
             )}
           </button>
         </form>
-
-        <div className="text-center text-sm text-gray-400 mt-4">
-          <p>Demo credentials: admin@roosly.com / admin123</p>
-        </div>
       </div>
     </div>
   );
