@@ -45,6 +45,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
             Roosly
           </Link>
           <ul className={styles.footerLinks}>
+            <li><Link href="/whatsapp">Connect WhatsApp</Link></li>
             <li><Link href="/privacy">Privacy</Link></li>
             <li><Link href="/terms-of-service">Terms</Link></li>
             <li><Link href="/user-data-deletion">Data deletion</Link></li>

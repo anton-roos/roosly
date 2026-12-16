@@ -9,6 +9,7 @@ This policy explains what personal information Roosly ("we", "us") collects thro
 - **When you contact us:** the name, email address and message you enter in the contact form, and the time you sent it. If you email us, we receive whatever your email contains.
 - **When you visit the website:** the pages you view, how far you scroll, how long you stay, the links and buttons you click, your device and browser type, and your approximate location. We collect this with Google Analytics.
 - **When you are a client:** your name, email address, and the invoices we issue to you.
+- **When you connect WhatsApp:** your WhatsApp Business account ID, business ID, display name and phone numbers, which we receive from Meta.
 - **When you have an account:** your name, email address, and a hashed form of your password.
 
 ## How we use it
@@ -35,6 +36,7 @@ We use these companies to run the website and our business. They handle informat
 - **EmailJS** delivers messages from the contact form to our inbox
 - **Vercel** hosts the website, and processes technical data such as IP addresses to do so
 - **Neon** hosts the database that holds client, invoice and account records
+- **Meta** runs the WhatsApp signup, if you choose to connect a WhatsApp Business account
 
 These companies may process information in countries other than yours. We may also share information when the law requires it.
 

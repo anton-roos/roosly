@@ -38,6 +38,12 @@ export default async function DashboardPage() {
                 >
                   Invoices
                 </Link>
+                <Link 
+                  href="/dashboard/whatsapp"
+                  className="px-4 py-2 text-gray-400 hover:text-white hover:bg-gray-800/50 rounded-lg transition-all"
+                >
+                  WhatsApp
+                </Link>
               </nav>
             </div>
             <div className="flex items-center space-x-4">

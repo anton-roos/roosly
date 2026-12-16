@@ -387,6 +387,16 @@
   font-weight: 700;
 }
 
+.legal .button {
+  margin-top: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.legal .button:hover {
+  background: var(--rose);
+}
+
 .legal > :last-child {
   padding-bottom: clamp(4.5rem, 9vw, 8rem);
 }
