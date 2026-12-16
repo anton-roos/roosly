@@ -55,7 +55,8 @@ export default async function WhatsAppPage({
             <ul>
               <li>A Facebook login that can manage your business</li>
               <li>Your business’s name, address and website</li>
-              <li>A phone number for WhatsApp that can receive a text or call</li>
+              <li>The phone with your WhatsApp number on it</li>
+              <li>If you use the WhatsApp Business app, version 2.24.17 or newer</li>
             </ul>
           </>
         )}
